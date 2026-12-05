@@ -199,7 +199,7 @@ status: 'Virtual Demonstration Completed – Physical Device Validation Pending'
     icon: HardDrive,
     tags: ['NIST SP 800-88 Rev. 2', 'Clear / Purge / Destroy', 'HDD', 'SSD', 'USB'],
     tools: ['NIST SP 800-88 Rev. 2', 'Manufacturer documentation', 'Instructor-approved test media'],
-    reportFile: 'reports/Activity_4_Practical_Demonstration_Virtual_Media_Ahmed_Mohamed_Ali.pdf',
+    reportFile: 'reports/activity4-report.pdf',
     sections: [
       { id: 'validation', title: 'Validation status', open: true, blocks: [
         { t: 'callout', tone: 'warn', title: 'Virtual Sanitization Demonstration Completed', text: 'A controlled virtual-media sanitization demonstration was completed using an 8 MiB test image. The image was overwritten with zeroes and verified through a full read-back inspection. The verification result was PASS. This exercise demonstrates the sanitization workflow in a virtual environment; physical-device validation remains pending.',},
