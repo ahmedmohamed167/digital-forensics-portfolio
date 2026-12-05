@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+html { scroll-behavior: smooth; }
+body { @apply bg-ink-900 text-slate-300 font-sans antialiased; }
+::selection { background: rgba(34, 211, 238, .3); }
+:focus-visible { outline: 2px solid #22d3ee; outline-offset: 3px; border-radius: 6px; }
+
+.bg-grid {
+  background-image:
+    linear-gradient(rgba(56, 189, 248, .06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(56, 189, 248, .06) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse at 50% 20%, #000 30%, transparent 75%);
+}
+.scan { animation: scan 9s linear infinite; }
+@keyframes scan { from { transform: translateY(-10%); } to { transform: translateY(110vh); } }
+.spin-slow { animation: spin 28s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.glass { @apply bg-ink-800/60 backdrop-blur-md border border-white/10; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .scan, .spin-slow { animation: none; }
+  * { transition-duration: .01ms !important; }
+}
